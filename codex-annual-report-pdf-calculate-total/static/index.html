@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Annual Report Ratio Calculator</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Batch annual report analysis</p>
+          <h1>Annual Report Ratio Calculator</h1>
+        </div>
+        <div class="actions">
+          <button id="sampleData" class="secondary" type="button">Load Example</button>
+          <button id="exportCsv" class="primary" type="button" disabled>Export CSV</button>
+        </div>
+      </section>
+
+      <section class="upload-panel" id="dropZone">
+        <input id="fileInput" type="file" accept="application/pdf,.pdf" multiple />
+        <div class="upload-copy">
+          <strong>Drop annual report PDFs here</strong>
+          <span>or click to choose files. Multiple companies are supported.</span>
+        </div>
+      </section>
+
+      <section class="status-row">
+        <div id="statusText">No PDFs analyzed yet.</div>
+        <div id="runMeta"></div>
+      </section>
+
+      <section class="summary-grid" id="summaryGrid" aria-label="Ratio averages"></section>
+
+      <section class="results-section">
+        <div class="section-heading">
+          <h2>Company Results</h2>
+          <span id="companyCount">0 companies</span>
+        </div>
+        <div class="table-wrap">
+          <table id="resultsTable">
+            <thead>
+              <tr>
+                <th>Company / PDF</th>
+                <th>Debt-to-Equity</th>
+                <th>Total Debt Ratio</th>
+                <th>ROE</th>
+                <th>ROA</th>
+                <th>Net Profit Margin</th>
+                <th>Total Assets Turnover</th>
+                <th>Equity Multiplier</th>
+                <th>DuPont ROE</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <div class="section-heading">
+          <h2>Extracted Figures</h2>
+          <span>Edit any figure and ratios update instantly.</span>
+        </div>
+        <div id="details"></div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

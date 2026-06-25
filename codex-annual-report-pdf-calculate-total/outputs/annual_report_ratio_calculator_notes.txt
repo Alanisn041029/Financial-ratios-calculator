@@ -1,0 +1,18 @@
+Annual Report Ratio Calculator
+
+Open the local app, upload one or more annual report PDFs, and review the extracted figures before relying on the ratios.
+
+Calculated ratios:
+- Debt-to-Equity = Total Debt / Total Equity
+- Total Debt Ratio = Total Debt / Total Assets
+- ROE = Net Income / Average Equity
+- ROA = Net Income / Average Assets
+- Net Profit Margin = Net Income / Revenue
+- Total Assets Turnover = Revenue / Average Assets
+- Equity Multiplier = Average Assets / Average Equity
+- DuPont ROE = Net Profit Margin x Total Assets Turnover x Equity Multiplier
+
+Notes:
+- Average assets and average equity use current and prior year figures when both are found.
+- If prior year figures are missing, the app falls back to current year figures.
+- PDF extraction is heuristic because annual reports vary widely. Use the editable figure fields to correct any unusual extraction before exporting CSV.

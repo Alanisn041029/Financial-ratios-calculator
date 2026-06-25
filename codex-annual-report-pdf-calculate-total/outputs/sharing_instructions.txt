@@ -1,0 +1,45 @@
+Why only your computer can open it
+
+The app was running on 127.0.0.1. That address only works on the same computer.
+
+What changed
+
+The server now supports a HOST environment variable.
+- HOST=127.0.0.1 means only this computer can open it.
+- HOST=0.0.0.0 means other devices can reach it if the network or public host allows access.
+
+Same WiFi access
+
+Run start_network.ps1.
+Find this computer's IPv4 address.
+Friends or other devices on the same WiFi can open:
+
+http://YOUR_IPV4_ADDRESS:8765
+
+Example:
+
+http://192.168.1.20:8765
+
+Different WiFi access
+
+If your friends are at their own homes using their own WiFi, a local IP address will not work. They need a public URL.
+
+Use one of these approaches:
+- Deploy the app to a public hosting service that supports Python.
+- Use a tunnel service to expose local port 8765 as a public HTTPS URL.
+
+Deployment settings
+
+Start command:
+python app.py
+
+Environment variables:
+HOST=0.0.0.0
+PORT=<the port provided by the host>
+
+Dependency file:
+requirements.txt
+
+Privacy note
+
+If this is public, uploaded annual reports are sent to the computer or server running the app. Do not share the public URL widely unless that is intended.
